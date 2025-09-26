@@ -1,3 +1,4 @@
+import styles from "./PostList.module.css";
 import PostCard from "../../entities/post/ui/PostCard";
 
 const posts = [
@@ -26,7 +27,7 @@ const posts = [
 
 export function PostsList() {
   return (
-    <div>
+    <div className={styles.container}>
       {posts.map((post) => (
         <PostCard key={post.id} post={post} />
       ))}

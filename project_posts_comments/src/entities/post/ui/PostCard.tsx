@@ -1,6 +1,15 @@
-function PostCard({ post }) {
+import styles from "./PostCard.module.css";
+
+interface PostCardProps {
+  title: string;
+  author: string;
+  date: string;
+  content: string;
+}
+
+function PostCard({ post }: { post: PostCardProps }) {
   return (
-    <div key={post.id} className="post-card">
+    <div className={styles.card}>
       <h2>{post.title}</h2>
       <p>
         <b>Автор:</b> {post.author}
