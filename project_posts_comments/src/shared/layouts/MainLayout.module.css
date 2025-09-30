@@ -4,3 +4,11 @@
   gap: 2rem;
   padding: 2rem;
 }
+
+.containerPostComment {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  gap: 2rem;
+  padding: 2rem;
+}

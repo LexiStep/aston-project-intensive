@@ -1,6 +1,7 @@
 import styles from "./PostCard.module.css";
 
-interface PostCardProps {
+export interface PostCardProps {
+  id: number;
   title: string;
   author: string;
   date: string;

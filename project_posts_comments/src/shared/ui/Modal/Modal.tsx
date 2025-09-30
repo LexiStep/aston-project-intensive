@@ -11,8 +11,24 @@ interface ModalProps {
   children: ReactNode;
 }
 
+interface CompoundSubcomponentProps {
+  children: ReactNode;
+}
+
+const ModalHeader = ({ children }: CompoundSubcomponentProps) => (
+  <div className={styles.modalHeader}>{children}</div>
+);
+
+const ModalBody = ({ children }: CompoundSubcomponentProps) => (
+  <div className={styles.modalBody}>{children}</div>
+);
+
+const ModalFooter = ({ children }: CompoundSubcomponentProps) => (
+  <div className={styles.modalFooter}>{children}</div>
+);
+
 const Modal = ({ isOpen, onClose, children }: ModalProps) => {
-  const overlayRef = useRef(null);
+  const overlayRef = useRef<HTMLDivElement>(null);
   const { theme } = useTheme();
 
   useEffect(() => {
@@ -51,20 +67,15 @@ const Modal = ({ isOpen, onClose, children }: ModalProps) => {
           theme === "dark" ? styles.darkMode : ""
         }`}
       >
-        <button
-          className={`${styles.closeBtn} ${
-            theme === "dark" ? styles.darkMode : ""
-          }`}
-          onClick={onClose}
-        >
-          ×
-        </button>
-        <h2 id="modal-title">О проекте</h2>
-        <div>{children}</div>
+        {children}
       </div>
     </div>,
     modalRoot
   );
 };
+
+Modal.Header = ModalHeader;
+Modal.Body = ModalBody;
+Modal.Footer = ModalFooter;
 
 export default Modal;
