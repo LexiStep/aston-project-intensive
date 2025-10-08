@@ -8,9 +8,9 @@ export function filterByLength(
 ): PostCardProps[] {
   switch (filter) {
     case "short":
-      return posts.filter((post) => post.title.length <= 10);
+      return posts.filter((post) => post.title.length <= 20);
     case "long":
-      return posts.filter((post) => post.title.length > 10);
+      return posts.filter((post) => post.title.length > 20);
     case "all":
     default:
       return posts;

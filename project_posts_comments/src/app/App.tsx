@@ -1,8 +1,8 @@
-import MainLayout from "../shared/layouts/MainLayout";
+import { AppRouter } from "./providers/router/router";
 // import "./App.css";
 
 function App() {
-  return <MainLayout />;
+  return <AppRouter />;
 }
 
 export default App;

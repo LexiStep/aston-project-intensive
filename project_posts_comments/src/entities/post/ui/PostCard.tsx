@@ -1,11 +1,10 @@
 import styles from "./PostCard.module.css";
 
 export interface PostCardProps {
+  userId: number;
   id: number;
   title: string;
-  author: string;
-  date: string;
-  content: string;
+  body: string;
 }
 
 function PostCard({ post }: { post: PostCardProps }) {
@@ -13,12 +12,12 @@ function PostCard({ post }: { post: PostCardProps }) {
     <div className={styles.card}>
       <h2>{post.title}</h2>
       <p>
-        <b>Автор:</b> {post.author}
+        <b>Автор:</b>
       </p>
       <p>
-        <b>Дата:</b> {post.date}
+        <b>Дата:</b>
       </p>
-      <p>{post.content}</p>
+      <p>{post.body}</p>
     </div>
   );
 }

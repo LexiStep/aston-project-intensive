@@ -37,10 +37,10 @@ export const PostLengthFilter: FC<PostLengthFilterProps> = ({
         >
           <option value="all">Все посты</option>
           <option value="short">
-            Короткие названия постов(до 10 символов)
+            Короткие названия постов(до 20 символов)
           </option>
           <option value="long">
-            Длинные названия постов(больше 10 символов)
+            Длинные названия постов(больше 20 символов)
           </option>
         </select>
       </label>
