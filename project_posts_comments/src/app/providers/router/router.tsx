@@ -12,13 +12,13 @@ const router = createBrowserRouter([
     path: "/",
     element: <MainLayout />,
     children: [
-      { index: true, element: <Posts /> },
-      { path: "posts", element: <Posts /> },
-      { path: "posts/:id", element: <PostDetails /> },
-      { path: "users/:id/albums", element: <UserAlbums /> },
-      { path: "albums/:id/photos", element: <AlbumPhotos /> },
-      { path: "users/:id/todos", element: <UserTodos /> },
-      { path: "users/:id/posts", element: <UserPosts /> },
+      { index: true, element: <Posts /> }, //done
+      { path: "posts", element: <Posts /> }, //done
+      { path: "posts/:id", element: <PostDetails /> }, //done
+      { path: "users/:id/albums", element: <UserAlbums /> }, //done
+      { path: "albums/:id/photos", element: <AlbumPhotos /> }, //done
+      { path: "users/:id/todos", element: <UserTodos /> }, //done
+      { path: "users/:id/posts", element: <UserPosts /> }, //done
     ],
   },
 ]);

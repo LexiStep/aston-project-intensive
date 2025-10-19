@@ -12,9 +12,11 @@ export const postsApi = createApi({
   baseQuery: fetchBaseQuery({
     baseUrl: "https://jsonplaceholder.typicode.com/",
   }),
+  tagTypes: ["Posts"],
   endpoints: (builder) => ({
     getPosts: builder.query<Post[], void>({
       query: () => "posts",
+      providesTags: ["Posts"],
     }),
   }),
 });

@@ -1,12 +1,11 @@
 .container {
   margin-top: 6rem;
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   align-items: center;
 
-  height: 100vh;
-  /* min-height: 100vh; */
-  /* overflow: auto; */
+  /* height: 100vh; */
+  min-height: 100vh;
 
   flex-direction: column;
   gap: 2rem;
