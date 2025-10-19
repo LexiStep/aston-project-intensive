@@ -1,0 +1,18 @@
+.card {
+  border: 0.1rem solid #ddd;
+  border-radius: 0.6rem;
+  padding: 1.6rem;
+  margin: 1rem 0;
+  box-shadow: 0.2rem 0.5rem rgba(0, 0, 0, 0.1);
+  /* background-color: #fafafa; */
+  cursor: default;
+}
+
+.title {
+  margin-bottom: 0.8rem;
+  font-weight: 600;
+}
+
+.info {
+  margin: 0.2rem 0;
+}
