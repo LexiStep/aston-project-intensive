@@ -1,0 +1,40 @@
+.filterContainer {
+  margin-bottom: 1.6rem;
+  padding: 1rem;
+  border: 0.1rem solid #000000;
+  border-radius: 0.6rem;
+  max-width: 30rem;
+  background-color: #ffffff;
+}
+
+.filterContainer.darkMode {
+  background-color: #151515;
+  border: 0.1rem solid #ffffff;
+}
+
+.label {
+  font-weight: bold;
+  margin-right: 0.8rem;
+}
+
+.select {
+  padding: 0.4rem 1rem;
+  border-radius: 0.4rem;
+  border: 0.1rem solid #000000;
+  cursor: pointer;
+  background-color: white;
+
+  width: fit-content;
+}
+
+.select.darkMode {
+  background-color: #151515;
+  border: 0.1rem solid #ffffff;
+  color: white;
+}
+
+.select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0.3rem #007bff; /* 0 0 3px / 10 = 0.3rem */
+}

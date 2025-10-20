@@ -1,0 +1,29 @@
+.card {
+  border: 0.1rem solid #ccc;
+  border-radius: 0.6rem;
+  padding: 1.4rem;
+  margin: 0.8rem 0;
+  box-shadow: 0 0.1rem 0.4rem rgba(0, 0, 0, 0.08);
+  cursor: default;
+}
+
+.title {
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+
+.info {
+  margin-bottom: 0.4rem;
+}
+
+.status {
+  font-weight: 500;
+}
+
+.completed {
+  color: #28a745;
+}
+
+.pending {
+  color: #dc3545;
+}

@@ -1,0 +1,15 @@
+.tabsContainer {
+  display: flex;
+  gap: 15px;
+}
+
+.activeTab {
+  font-weight: bold;
+  color: blue;
+  border-bottom: 2px solid blue;
+  text-decoration: none;
+}
+
+.inactiveTab {
+  text-decoration: none;
+}
