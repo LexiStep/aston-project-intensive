@@ -1,12 +1,6 @@
 import { Link } from "react-router-dom";
 import styles from "./PostCard.module.css";
-
-export interface PostCardProps {
-  userId: number;
-  id: number;
-  title: string;
-  body: string;
-}
+import type { PostCardProps } from "../model/types";
 
 function PostCard({ post }: { post: PostCardProps }) {
   return (
@@ -15,7 +9,7 @@ function PostCard({ post }: { post: PostCardProps }) {
         <Link to={`/posts/${post.id}`}>{post.title}</Link>
       </h2>
       <p>
-        <b>Автор:</b>
+        <b>Автор:{post.userId}</b>
       </p>
       <p>
         <b>Дата:</b>

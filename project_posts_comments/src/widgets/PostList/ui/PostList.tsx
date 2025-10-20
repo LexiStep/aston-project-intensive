@@ -10,6 +10,7 @@ import {
 import { PostLengthFilter } from "../../../features/PostLengthFilter/ui/PostLengthFilter";
 import withLoading from "../../../shared/lib/hoc/withLoading";
 import { usePosts } from "../../../features/PostList/model/hooks/usePosts";
+import { ItemList } from "../../../shared/ui/ItemList/ItemList";
 
 function PostsList() {
   const [lengthFilter, setLengthFilter] = useState<LengthFilterType>("all");
@@ -31,9 +32,10 @@ function PostsList() {
     <div className={styles.containerFilterPost}>
       <PostLengthFilter selected={lengthFilter} onChange={onFilterChange} />
       <div className={styles.container}>
-        {filteredPosts.map((post) => (
-          <PostCard key={post.id} post={post} />
-        ))}
+        <ItemList
+          items={filteredPosts}
+          renderItem={(post) => <PostCard key={post.id} post={post} />}
+        />
       </div>
     </div>
   );

@@ -1,6 +1,4 @@
-import React, { type FC } from "react";
 import type { LengthFilterType } from "../lib/filterByLength";
-
 import styles from "./PostLengthFilter.module.css";
 import { useTheme } from "../../../shared/lib/theme/useTheme";
 
@@ -9,10 +7,10 @@ interface PostLengthFilterProps {
   onChange: (filter: LengthFilterType) => void;
 }
 
-export const PostLengthFilter: FC<PostLengthFilterProps> = ({
+export function PostLengthFilter({
   selected,
   onChange,
-}) => {
+}: PostLengthFilterProps) {
   const { theme } = useTheme();
 
   const handleChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
@@ -46,4 +44,4 @@ export const PostLengthFilter: FC<PostLengthFilterProps> = ({
       </label>
     </div>
   );
-};
+}

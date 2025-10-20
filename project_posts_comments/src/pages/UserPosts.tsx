@@ -7,6 +7,7 @@ import {
 } from "../entities/post/model/slice/postSlice";
 import type { RootState, AppDispatch } from "../app/providers/store/store";
 import PostCard from "../entities/post/ui/PostCard";
+import { ItemList } from "../shared/ui/ItemList/ItemList";
 
 export default function UserPosts() {
   const { id } = useParams<{ id: string }>();
@@ -34,9 +35,10 @@ export default function UserPosts() {
 
   return (
     <div>
-      {posts.map((post) => (
-        <PostCard key={post.id} post={post} />
-      ))}
+      <ItemList
+        items={posts}
+        renderItem={(post) => <PostCard key={post.id} post={post} />}
+      />
     </div>
   );
 }

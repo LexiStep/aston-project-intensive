@@ -1,11 +1,6 @@
 import { Link } from "react-router-dom";
 import styles from "./AlbumCard.module.css";
-
-export interface AlbumCardProps {
-  userId: number;
-  id: number;
-  title: string;
-}
+import type { AlbumCardProps } from "../model/types";
 
 function AlbumCard({ album }: { album: AlbumCardProps }) {
   return (

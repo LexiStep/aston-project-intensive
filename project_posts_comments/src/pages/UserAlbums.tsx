@@ -11,6 +11,7 @@ import {
 
 import type { RootState, AppDispatch } from "../app/providers/store/store";
 import AlbumCard from "../entities/album/ui/AlbumCard";
+import { ItemList } from "../shared/ui/ItemList/ItemList";
 
 export default function UserAlbums() {
   // const navigate = useNavigate();
@@ -42,13 +43,10 @@ export default function UserAlbums() {
 
   return (
     <div>
-      {albums.map((album) => (
-        <AlbumCard
-          // onClick={() => navigate(`/albums/${album.id}/photos`)}
-          key={album.id}
-          album={album}
-        />
-      ))}
+      <ItemList
+        items={albums}
+        renderItem={(album) => <AlbumCard key={album.id} album={album} />}
+      />
     </div>
   );
 }

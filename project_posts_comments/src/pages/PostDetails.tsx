@@ -12,6 +12,7 @@ import CommentCard from "../entities/comment/ui/CommentCard";
 import { useGetCommentsByPostIdQuery } from "../entities/comment/api/commentsApi";
 
 import styles from "../widgets/CommentList/ui/CommentList.module.css";
+import { ItemList } from "../shared/ui/ItemList/ItemList";
 
 export default function PostDetails() {
   const { id } = useParams<{ id: string }>();
@@ -56,10 +57,14 @@ export default function PostDetails() {
       <button className={styles.toggleBtn} onClick={toggleExpand}>
         {allExpanded ? "Свернуть все" : "Развернуть все"}
       </button>
-      {allExpanded &&
-        comments?.map((comment) => (
-          <CommentCard key={comment.id} comment={comment} />
-        ))}
+      {allExpanded && (
+        <ItemList
+          items={comments}
+          renderItem={(comment) => (
+            <CommentCard key={comment.id} comment={comment} />
+          )}
+        />
+      )}
     </div>
   );
 }

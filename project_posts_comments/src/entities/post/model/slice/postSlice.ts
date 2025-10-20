@@ -3,8 +3,9 @@ import {
   createAsyncThunk,
   createEntityAdapter,
 } from "@reduxjs/toolkit";
+
 import type { RootState } from "../../../../app/providers/store/store";
-import type { Post } from "../../api/postsApi";
+import type { Post, PostState } from "../types";
 
 // export interface Post {
 //   userId: number;
@@ -16,11 +17,6 @@ import type { Post } from "../../api/postsApi";
 const postAdapter = createEntityAdapter<Post, number>({
   selectId: (post: Post) => post.id,
 });
-
-interface PostState {
-  status: "idle" | "loading" | "succeeded" | "failed";
-  error: string | null;
-}
 
 const initialState = postAdapter.getInitialState<PostState>({
   status: "idle",

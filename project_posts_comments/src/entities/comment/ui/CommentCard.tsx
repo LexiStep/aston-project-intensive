@@ -1,12 +1,5 @@
+import type { CommentCardProps } from "../model/types";
 import styles from "./CommentCard.module.css";
-
-export interface CommentCardProps {
-  postId: number;
-  id: number;
-  name: string;
-  email: string;
-  body: string;
-}
 
 function CommentCard({ comment }: { comment: CommentCardProps }) {
   return (

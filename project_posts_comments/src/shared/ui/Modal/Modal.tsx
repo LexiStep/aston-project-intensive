@@ -1,4 +1,9 @@
-import React, { useEffect, useRef, type ReactNode } from "react";
+import {
+  useEffect,
+  useRef,
+  type PropsWithChildren,
+  type ReactNode,
+} from "react";
 import ReactDOM from "react-dom";
 import styles from "./Modal.module.css";
 import { useTheme } from "../../lib/theme/useTheme";
@@ -15,19 +20,29 @@ interface CompoundSubcomponentProps {
   children: ReactNode;
 }
 
-const ModalHeader = ({ children }: CompoundSubcomponentProps) => (
+const ModalHeader = ({
+  children,
+}: PropsWithChildren<CompoundSubcomponentProps>) => (
   <div className={styles.modalHeader}>{children}</div>
 );
 
-const ModalBody = ({ children }: CompoundSubcomponentProps) => (
+const ModalBody = ({
+  children,
+}: PropsWithChildren<CompoundSubcomponentProps>) => (
   <div className={styles.modalBody}>{children}</div>
 );
 
-const ModalFooter = ({ children }: CompoundSubcomponentProps) => (
+const ModalFooter = ({
+  children,
+}: PropsWithChildren<CompoundSubcomponentProps>) => (
   <div className={styles.modalFooter}>{children}</div>
 );
 
-const Modal = ({ isOpen, onClose, children }: ModalProps) => {
+const Modal = ({
+  isOpen,
+  onClose,
+  children,
+}: PropsWithChildren<ModalProps>) => {
   const overlayRef = useRef<HTMLDivElement>(null);
   const { theme } = useTheme();
 

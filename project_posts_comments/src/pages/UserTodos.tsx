@@ -7,6 +7,7 @@ import {
 } from "../entities/user/model/slice/userSlice";
 import TodoCard from "../entities/todo/ui/TodoCard";
 import type { RootState, AppDispatch } from "../app/providers/store/store";
+import { ItemList } from "../shared/ui/ItemList/ItemList";
 
 export default function UserTodos() {
   const { id } = useParams<{ id: string }>();
@@ -36,9 +37,10 @@ export default function UserTodos() {
 
   return (
     <div>
-      {todos.map((todo) => (
-        <TodoCard key={todo.id} todo={todo} />
-      ))}
+      <ItemList
+        items={todos}
+        renderItem={(todo) => <TodoCard key={todo.id} todo={todo} />}
+      />
     </div>
   );
 }

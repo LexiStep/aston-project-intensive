@@ -4,9 +4,9 @@ import {
   createEntityAdapter,
 } from "@reduxjs/toolkit";
 import type { RootState } from "../../../../app/providers/store/store";
-import type { Album } from "../../../album/api/albumsApi";
-import type { Todo } from "../../../todo/api/todosApi";
-import type { Post } from "../../../post/api/postsApi";
+import type { Album } from "../../../album/model/types";
+import type { Todo } from "../../../todo/model/types";
+import type { Post } from "../../../post/model/types";
 
 const albumsAdapter = createEntityAdapter<Album>();
 const todosAdapter = createEntityAdapter<Todo>();

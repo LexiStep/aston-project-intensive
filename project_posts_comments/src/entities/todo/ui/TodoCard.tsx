@@ -1,11 +1,5 @@
+import type { TodoCardProps } from "../model/types";
 import styles from "./TodoCard.module.css";
-
-export interface TodoCardProps {
-  userId: number;
-  id: number;
-  title: string;
-  completed: boolean;
-}
 
 function TodoCard({ todo }: { todo: TodoCardProps }) {
   const statusClass = todo.completed ? styles.completed : styles.pending;

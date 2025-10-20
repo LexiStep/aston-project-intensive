@@ -1,15 +1,3 @@
-// import { useParams } from "react-router-dom";
-
-// export default function AlbumPhotos() {
-//   const { id } = useParams<{ id: string }>();
-//   const albumId = Number(id);
-
-//   // Загрузите фотографии по albumId и отобразите их
-//   // Например, используйте RTK Query или thunk
-
-//   return <div>Здесь будут фотографии альбома {albumId}</div>;
-// }
-
 import { useParams } from "react-router-dom";
 import { useGetPhotosByAlbumIdQuery } from "../entities/album/api/albumsApi";
 
